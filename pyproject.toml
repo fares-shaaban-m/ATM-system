@@ -1,0 +1,18 @@
+[project]
+name = "atm-system"
+version = "1.0.0"
+description = "A simple ATM system simulation"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pwinput",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
